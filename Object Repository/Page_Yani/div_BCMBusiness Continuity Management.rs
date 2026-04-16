@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_BCMBusiness Continuity Management</name>
+   <tag></tag>
+   <elementGuidId>2ba19a28-8e05-47a3-a971-52eb2dd2a03f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div/div[2]/div/div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>847d339d-490a-4819-b033-5034c3731a77</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fade-up relative cursor-pointer rounded-xl shadow-md p-6 flex flex-col items-center justify-center hover:shadow-xl transition-shadow duration-300 overflow-hidden</value>
+      <webElementGuid>3e02bfa6-0cac-4df5-97aa-859d0a57bad8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>BCMBusiness Continuity Management</value>
+      <webElementGuid>4ae0883b-8e3d-45f6-a9ce-1a027056e6e6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;relative min-h-screen&quot;]/div[@class=&quot;flex items-center justify-center px-16 mt-12&quot;]/div[@class=&quot;grid gap-6 px-4 sm:px-0 w-full grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 max-w-8xl&quot;]/div[@class=&quot;fade-up relative cursor-pointer rounded-xl shadow-md p-6 flex flex-col items-center justify-center hover:shadow-xl transition-shadow duration-300 overflow-hidden&quot;]</value>
+      <webElementGuid>4d302d71-44f8-4ed3-886e-95bd08485ac0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div/div[2]/div/div[2]</value>
+      <webElementGuid>234446d7-8e5e-4a27-aa3e-405f255e7212</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Auditor'])[1]/following::div[2]</value>
+      <webElementGuid>df013260-cd33-40e0-a782-584f7bacf6ef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='AI'])[1]/following::div[2]</value>
+      <webElementGuid>f457def5-3c81-4415-b623-802471907514</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cybersecurity'])[1]/preceding::div[4]</value>
+      <webElementGuid>cd38e396-7d84-4b33-876c-95c9ce031158</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]</value>
+      <webElementGuid>99915231-3392-4571-952f-cd0de62ee524</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'BCMBusiness Continuity Management' or . = 'BCMBusiness Continuity Management')]</value>
+      <webElementGuid>959d58fb-ce0e-4b16-88c6-055446905796</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

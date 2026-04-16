@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Sama</name>
+   <tag></tag>
+   <elementGuidId>93d4af57-e51a-4844-a2ef-d90ff064d45e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div/div[2]/div[3]/div[2]/div/div[3]/div/div[2]/div[6]/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>892f9155-43a3-43f3-9656-58a9fcd5182e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex items-center gap-4</value>
+      <webElementGuid>83b71e9d-ceeb-4ff8-a6b1-47e70ab259e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Sama</value>
+      <webElementGuid>7a70aa49-2fd5-47e7-808b-699aeb5341a3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;w-screen h-screen flex&quot;]/div[@class=&quot;flex-1 flex flex-col&quot;]/div[@class=&quot;py-[6px] flex flex-col items-center justify-center gap-1&quot;]/div[@class=&quot;flex items-center justify-between gap-2 w-[85%] px-4 mb-2&quot;]/div[@class=&quot;flex items-center justify-center gap-3&quot;]/div[@class=&quot;relative&quot;]/div[@class=&quot;absolute bottom-[36px] w-[250px] gap-0 rounded-[8px] border-muted bg-primary-foreground border-[1px] border-muted p-[2px_8px] scrollbar-custom&quot;]/div[@class=&quot;space-y-2 overflow-y-scroll max-h-[200px] pr-1 scrollbar-custom&quot;]/div[@class=&quot;flex items-center justify-between w-full p-3 gap-1 hover:bg-[#244A73] hover:text-white cursor-pointer&quot;]/div[@class=&quot;flex items-center gap-4&quot;]</value>
+      <webElementGuid>dc53c05a-dddb-441b-9864-c7961a651e2e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div/div[2]/div[3]/div[2]/div/div[3]/div/div[2]/div[6]/div</value>
+      <webElementGuid>fed601cf-2f90-4389-ad34-1d2f9fb0d1d5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bcm-dg'])[1]/following::div[2]</value>
+      <webElementGuid>3921d9f8-0074-476b-9beb-caa0f06065f9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Training'])[1]/following::div[4]</value>
+      <webElementGuid>ced3f927-b575-43dd-8b2e-afc5ef09ff7c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='All'])[2]/preceding::div[1]</value>
+      <webElementGuid>884b2161-fb71-4ba9-8897-4032116d08aa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[6]/div</value>
+      <webElementGuid>55ed9fef-ffa4-4002-8e7c-35c26a05beb7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Sama' or . = 'Sama')]</value>
+      <webElementGuid>4659d57c-27fb-43df-9bd5-924b97ad015f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
